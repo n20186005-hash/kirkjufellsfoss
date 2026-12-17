@@ -57,12 +57,12 @@ function HotelCard({ name, description, price }: { name: string; description: st
 
       {/* Content */}
       <div className="flex-1">
-        <div className="flex justify-between items-start gap-2 mb-2">
-          <h3 className="font-semibold" style={{ color: 'var(--text-primary)' }}>
+        <div className="flex flex-wrap justify-between items-start gap-2 mb-2">
+          <h3 className="flex-1 font-semibold" style={{ color: 'var(--text-primary)' }}>
             {name}
           </h3>
           <span
-            className="text-sm font-medium flex-shrink-0"
+            className="text-sm font-medium max-w-full"
             style={{ color: 'var(--accent)' }}
           >
             {price}
