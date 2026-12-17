@@ -1,3 +1,5 @@
+import { Link } from '@/i18n/navigation';
+import { nearbyPath } from '@/data/nearby';
 import { useTranslations, useMessages } from 'next-intl';
 
 export default function Intro() {
@@ -72,7 +74,8 @@ export default function Intro() {
             {tOff('title')}
           </h2>
           <div className="text-base leading-relaxed whitespace-pre-wrap" style={{ color: 'var(--text-secondary)' }}>
-            {tOff('text')}
+            {tOff('text')}{' '}
+            <Link className="underline" href={nearbyPath('kirkjufell')}>{tOff('link')}</Link>
           </div>
         </div>
       </div>

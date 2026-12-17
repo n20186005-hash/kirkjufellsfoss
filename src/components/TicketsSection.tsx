@@ -66,7 +66,7 @@ export default function TicketsSection() {
             <line x1="2" y1="10" x2="22" y2="10"/>
           </svg>
           <div>
-            <p className="font-medium" style={{ color: 'var(--text-primary)' }}>{t('card')}</p>
+            <p className="font-medium" style={{ color: 'var(--text-primary)' }}><a className="underline" href="https://www.sannir.is/kf">{t('card')}</a></p>
             <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('cardPrice')}</p>
           </div>
         </div>

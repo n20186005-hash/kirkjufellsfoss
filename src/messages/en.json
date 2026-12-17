@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Kirkjufellsfoss｜Photographic Hotspot with Iconic Waterfall & Distinctly Shaped Mountain - Iceland",
-    "description": "Complete guide to Kirkjufellsfoss in Grundarfjörður, Iceland. Learn about the iconic waterfall, panoramic views, photography tips, and visitor information."
+    "title": "Kirkjufellsfoss Waterfall | Parking & Walk to the Kirkjufell View",
+    "description": "Find the waterfall car park west of Grundarfjörður, check how to pay and follow the signed path for a view of Kirkjufell without climbing the mountain."
   },
   "hero": {
     "title": "Kirkjufellsfoss",
-    "subtitle": "Photographic Hotspot with Iconic Waterfall & Distinctly Shaped Mountain, Iceland",
+    "subtitle": "The waterfall walk with a view of Kirkjufell, Snæfellsnes",
     "rating": "4.6",
     "reviewCount": "7,679 reviews",
-    "hours": "Open 24 hours",
+    "hours": "Visit in daylight",
     "openMaps": "View Location",
     "bgImage": "/gallery/Kirkjufellsfoss (1).jpg",
     "openMapsUrl": "https://maps.app.goo.gl/f1JesQgkNCFUtFNr7"
@@ -16,15 +16,15 @@
   "intro": {
     "aboutTitle": "About Kirkjufellsfoss",
     "aboutText": "Kirkjufellsfoss is one of Iceland's most photographed waterfalls, located near the iconic Kirkjufell mountain in Grundarfjörður, Snæfellsnes Peninsula.",
-    "title": "Discover Iceland's Most Photogenic Waterfall",
-    "description": "Kirkjufellsfoss is a small but mighty waterfall that has become one of Iceland's most iconic photographic spots. With Kirkjufell mountain rising dramatically in the background, this location offers breathtaking panoramic views.\n\nThe waterfall consists of multiple cascades, and there's a walking path that allows you to view it from different angles. Whether you visit during the bright summer midnight sun or the northern lights season in winter, Kirkjufellsfoss never fails to impress.",
+    "title": "Where to see Kirkjufell and the falls together",
+    "description": "Kirkjufellsfoss is the waterfall. Kirkjufell is the mountain across the road. For the familiar view with white water in the foreground, start at the waterfall car park west of Grundarfjörður. Stay on the falls side and look back towards the mountain from an open viewing platform.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "Best photography light is during sunrise or sunset",
-        "The walking path around the waterfall is easy and suitable for all ages",
-        "Visit in summer for midnight sun or winter for northern lights",
-        "Multiple viewing angles available from the designated paths"
+        "Choose the waterfall car park as your destination.",
+        "Check the vehicle class and payment sign before walking.",
+        "Keep to the marked path even if an old track looks shorter.",
+        "Leave enough daylight for the walk back and the drive."
       ]
     },
     "highlights": {
@@ -37,12 +37,12 @@
       ]
     },
     "alsoKnownAs": {
-      "title": "Also Known As",
+      "title": "Names on the map",
       "items": [
-        "Church Mountain Waterfall",
-        "Kirkjufell Waterfall",
-        "Snæfellsnes Peninsula Icon",
-        "Straw Hat Mountain"
+        "Kirkjufellsfoss — waterfall",
+        "Kirkjufell — mountain",
+        "Grundarfjörður — nearby town",
+        "Snæfellsnes — peninsula"
       ]
     }
   },
@@ -62,64 +62,54 @@
     "addressValue": "WMGQ+FFJ, 351 Grundarfjörður, Iceland"
   },
   "hours": {
-    "title": "Opening Hours",
-    "fortress": "Site Access",
-    "fortressDesc": "The waterfall and surrounding area are accessible 24 hours a day, year-round. No entrance fee required.",
-    "fortressTime": "24 Hours",
-    "tip": "It is recommended to visit during daylight for safety. Summer offers midnight sun viewing opportunities.",
-    "rosenborg": "Open 24 hours, year-round",
-    "rosenborgTime": "00:00-24:00 (no closure)",
-    "summer": "Summer (May-Sep)",
-    "summerTime": "00:00-24:00 (no closure)",
-    "winter": "Winter (Oct-Apr)",
-    "winterTime": "00:00-24:00 (no closure)",
-    "christmas": "Holidays",
-    "christmasTime": "00:00-24:00 (no closure)"
+    "title": "When to visit the falls",
+    "summer": "Summer",
+    "summerTime": "Check path notices",
+    "winter": "Winter",
+    "winterTime": "Plan around daylight",
+    "christmas": "Strong winds",
+    "christmasTime": "Skip exposed steps",
+    "rosenborg": "Ice or poor visibility",
+    "rosenborgTime": "Turn back early",
+    "tip": "Check <roads>Route 54 conditions</roads> and <safety>SafeTravel alerts</safety> before leaving. An open road tells you nothing about ice on the steps."
   },
   "tickets": {
-    "title": "Ticket Prices",
-    "fortress": "Waterfall Area & Trails",
-    "free": "Free Admission",
-    "fortressDesc": "The Kirkjufellsfoss waterfall area, viewing platforms, and surrounding trails are open to the public 24/7 free of charge. No entrance tickets are required.",
-    "parking": "Parking Fee (Since 2023)",
-    "parkingDesc": "While the attraction is free, using the official parking lot next to the waterfall requires a parking fee (used for site maintenance).",
-    "parkingPrice": "1000 ISK / vehicle",
-    "garden": "Free admission (No ticket required)",
-    "gardenPrice": "0 ISK / 0 EUR",
-    "rosenborg": "Free admission",
-    "adults": "Adults: Free",
-    "adultsPrice": "0 ISK",
-    "students": "Students: Free",
-    "studentsPrice": "0 ISK",
-    "under17": "Under 17: Free",
-    "under17Price": "0 ISK",
-    "card": "No card / pass required",
-    "cardPrice": "N/A (No card)",
-    "note": "Note: The attraction is permanently free, open 24/7, with no entrance fees. The only cost is a parking fee of approx 1000 ISK per visit (optional, limited free parking nearby). There are no secondary charges."
+    "title": "Kirkjufellsfoss parking",
+    "garden": "Private car park",
+    "gardenPrice": "Paid at all hours",
+    "rosenborg": "How to pay",
+    "adults": "Rate",
+    "adultsPrice": "By vehicle class",
+    "students": "On site",
+    "studentsPrice": "Scan the sign’s QR code",
+    "under17": "App",
+    "under17Price": "EasyPark",
+    "card": "Check current rates with Sannir",
+    "cardPrice": "Pay the same day to avoid a surcharge. EasyPark adds a service fee. If CameraPark is enabled, check for an automatic charge before paying again."
   },
   "transport": {
     "title": "How to Get Here",
     "walking": {
       "title": "By Car",
       "badge": "Recommended",
-      "desc": "From Reykjavík"
+      "desc": "Take Route 1 north, then Route 54 towards Grundarfjörður. Check road conditions before leaving."
     },
     "metro": "By car",
-    "metroDesc": "Follow Route 1 north from Reykjavík, then Route 54 toward Grundarfjörður. Allow about 2.5–3 hours.",
+    "metroDesc": "Take Route 1 north, then Route 54 towards Grundarfjörður. Check road conditions before leaving.",
     "train": "Guided day tour",
     "trainDesc": "Many Snæfellsnes day tours from Reykjavík include a stop at Kirkjufellsfoss. Check the itinerary when booking.",
     "bus": "Regional buses",
     "busDesc": "Check Strætó routes 58 and 82 for connections to Grundarfjörður. Arrange the onward trip from the town stop to the falls.",
-    "taxi": "From Reykjavík",
-    "taxiDesc": "The waterfall is about 180 km from the capital. Allow about 2.5–3 hours by car.",
+    "taxi": "Winter driving",
+    "taxiDesc": "Allow for the return drive in daylight. Postpone the stop if wind or snow makes the road unsafe.",
     "rideshare": "Waterfall parking",
     "rideshareDesc": "Use the designated car park beside Route 54 and follow the posted payment instructions.",
     "cycling": "Walking from the car park",
-    "cyclingDesc": "Follow the marked path from the car park to the waterfall viewpoints.",
+    "cyclingDesc": "Follow the signed waterfall path. Check the steps before continuing to a lower platform.",
     "fromStation": "From Grundarfjörður",
-    "fromStationDesc": "The car park is about 2.5 km west of town on Route 54.",
+    "fromStationDesc": "Drive west on Route 54 and turn at the sign for Kirkjufellsfoss parking.",
     "fromNyhavn": "Driving from Reykjavík",
-    "fromNyhavnDesc": "From Route 1, take Route 54 and follow the signs to Grundarfjörður and the waterfall."
+    "fromNyhavnDesc": "Take Route 1 north, then Route 54 towards Grundarfjörður. Check road conditions before leaving."
   },
   "knowledge": {
     "title": "History & Geology",
@@ -135,15 +125,15 @@
     ]
   },
   "route": {
-    "title": "Route",
-    "overview": "Visiting Kirkjufellsfoss is very straightforward. It is recommended to set aside 1-1.5 hours to photograph the waterfall and Kirkjufell mountain from different angles.",
+    "title": "The walk from the car park",
+    "overview": "Choose your turning point on the way out. The first open platform may give you the view you want, especially when the lower steps are wet.",
     "steps": [
-      "Arrival & Parking: Park your vehicle at the free parking lot next to the highway",
-      "Lower Cascades: The first sight will be the lower cascades, perfect for water-level shots",
-      "Walk up the Trail: Follow the well-maintained gravel path up the slope",
-      "Classic Viewpoint: Arrive at the viewing platform next to the upper falls, the best spot to capture the waterfall with Kirkjufell in the background",
-      "Cross the Bridge: Walk across the small bridge above the waterfall to enjoy different lighting and angles",
-      "Return Descent: Walk back down the gentle path to the parking lot, pausing again to capture the changing light and shadows"
+      "Where should I park? Use the signed Kirkjufellsfoss lot off Route 54. If it is full, come back later. Keep the road shoulder clear.",
+      "Do I pay for a quick photo stop? Parking charges apply around the clock. Check your vehicle class and the payment sign even for a brief visit.",
+      "Which way do I walk? From the lot follow signs towards the old bridge and waterfall platforms. Follow any posted diversion in place of an older map.",
+      "Where do I get the classic picture? From an open platform, turn towards the peak and tilt the camera down until the cascades fill the foreground. Stay behind the rail.",
+      "Do I have to take the stairs? No. Steps connect viewing levels. If anyone in your group cannot manage the descent and the climb back, stay at the upper level.",
+      "What if the path is icy? Turn back along the marked path before the slippery section. If snow hides the route or wind affects your balance, skip the walk."
     ],
     "tips": {
       "title": "Tips",
@@ -157,15 +147,15 @@
     "spots": [
       {
         "name": "Classic Postcard View",
-        "desc": "Located next to the upper waterfall. Use a wide-angle lens to capture the flowing water as the foreground with the complete Kirkjufell mountain in the background. This is also the exact Game of Thrones filming perspective."
+        "desc": "Use a wide frame from behind the railing to keep the peak and the nearer cascades in view."
       },
       {
         "name": "The Small Bridge",
-        "desc": "Standing on the small bridge above the waterfall, you can capture dynamic shots of the water rushing down."
+        "desc": "If the bridge approach is open, frame the water from the side without blocking the crossing."
       },
       {
         "name": "Northern Lights Spot",
-        "desc": "On winter nights, set up your tripod near the parking lot or the classic viewpoint. The extremely low light pollution here makes it a perfect spot for framing the Northern Lights alongside the mountain."
+        "desc": "Scout the path in daylight. Skip night photography if you cannot see the edge of the path or the footing is icy."
       }
     ],
     "tips": "Using an ND filter (Neutral Density filter) can help you achieve that silky smooth water effect during the daytime. Due to strong winds, be sure to use a sturdy tripod."
@@ -356,8 +346,9 @@
     "backToHome": "Back to Home"
   },
   "officialManagement": {
-    "title": "About Kirkjufellsfoss",
-    "text": "Located near Grundarfjörður on the Snæfellsnes Peninsula, Kirkjufellsfoss is one of Iceland's most iconic natural landscapes. Together with Kirkjufell (Church Mountain) in the background, it forms the most photographed scene in Iceland. The area is jointly managed for ecological protection and tourism by the Environment Agency of Iceland and the local municipality."
+    "title": "Do I need to climb Kirkjufell?",
+    "text": "No. The view is from the waterfall path. The mountain has steep, slippery rock faces and climbing is prohibited in winter.",
+    "link": "Kirkjufell viewpoints and safety"
   },
   "privacy": {
     "title": "Privacy Policy",

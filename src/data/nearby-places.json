@@ -3,7 +3,7 @@
     "slug": "kirkjufell",
     "localName": "Kirkjufell",
     "region": "north",
-    "source": "https://www.west.is/en/place/kirkjufell-mountain",
+    "source": "https://www.west.is/en/destinations/nature-1/kirkjufell-mountain",
     "mapQuery": "Kirkjufell Mountain, Grundarfjörður Iceland",
     "photo": {
       "path": "/nearby/kirkjufell.jpg",
@@ -15,23 +15,23 @@
     "zh": {
       "name": "教会山",
       "type": "山峰",
-      "description": "冰川侵蚀留下孤立山体，层状岩壁与狭长山脚随观赏角度改变轮廓。",
+      "description": "从 Grundarfjörður 镇西的教会山瀑布步道看 Kirkjufell，山峰像一顶尖帽。换到镇上看，山脊就显得宽了许多。",
       "transport": "从格伦达菲厄泽镇向西走 54 号公路，在瀑布停车区停靠，从标示步道看山。",
       "photo": "从瀑布步道把山峰与水流置于同一画面。",
       "management": "教会山瀑布旁的访客停车地块为私人土地，停车收费由 Sannir 公布。山体通行请查阅地主及 Grundarfjörður 市镇的访客信息。",
-      "access": "可在公共观景路径远观。停车收费及登山通行依入口规定。",
-      "visit": "短停以山脚和瀑布观景为主；登顶属于另一项行程，请先查当地限制。",
+      "access": "请沿开放的瀑布步道观山。冬季禁止攀登教会山。",
+      "visit": "留意瀑布上方山坡横向延伸的岩层。云雾遮住山尖时，留在原处拍山脚与水流即可。",
       "area": "54 号公路，Grundarfjörður 西侧"
     },
     "en": {
       "name": "Kirkjufell",
       "type": "Mountain",
-      "description": "Glacial erosion helped isolate the mountain, and its layered cliffs and narrow base give it a different silhouette from either side.",
+      "description": "See Kirkjufell from the Kirkjufellsfoss path west of Grundarfjörður. The falls give you the familiar pointed profile, while the view from town shows a broader ridge.",
       "transport": "Drive west from Grundarfjörður on Route 54 and use the waterfall parking area for signed ground-level views.",
       "photo": "Frame the peak above the running water from the waterfall path.",
       "management": "The visitor car park by the waterfall is on private land, with parking charges published by Sannir. Consult landowner and Grundarfjörður visitor information for access to the mountain.",
-      "access": "View from public paths. Check posted parking charges and mountain access rules.",
-      "visit": "For a short stop, use the low viewpoints and waterfall path. Check local restrictions separately for any summit trip.",
+      "access": "Stay on open waterfall paths. Winter climbing is prohibited.",
+      "visit": "Watch for the horizontal bands of rock above the cascades. If the summit disappears into cloud, keep to the same viewpoint and frame the lower slopes.",
       "area": "Route 54, west of Grundarfjörður"
     },
     "managementSource": "https://www.sannir.is/kf"

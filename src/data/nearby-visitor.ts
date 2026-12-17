@@ -6,8 +6,8 @@ type Fee = Bilingual & { source?: string };
 
 const fees = {
   kirk: {
-    zh: '瀑布旁私人停车区按车辆类别收费。Sannir 公示小型车 1,400 ISK、中型车 1,800 ISK、大型车 6,400 ISK。山地向导如需预约，费用另计。',
-    en: 'The private waterfall car park charges by vehicle class. Sannir lists ISK 1,400 for small, ISK 1,800 for medium and ISK 6,400 for large vehicles. Mountain guiding is separate.',
+    zh: '瀑布停车区按车型全天收费。按现场告示当天缴清，使用 EasyPark 另有服务费。',
+    en: 'Parking charges apply at all hours and vary by vehicle class. Pay on the day using the posted instructions. EasyPark adds a service fee.',
     source: 'https://www.sannir.is/kf',
   },
   park: {

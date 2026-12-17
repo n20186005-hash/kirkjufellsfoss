@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Kirkjufellsfoss｜冰岛标志性瀑布与独特山景的摄影胜地",
-    "description": "冰岛 Grundarfjörður Kirkjufellsfoss 完整指南。了解标志性瀑布、全景视角、摄影技巧和游客信息。"
+    "title": "Kirkjufellsfoss 教会山瀑布｜停车缴费、观景步道与冬季路况",
+    "description": "从 Grundarfjörður 沿 54 号公路向西，到教会山瀑布停车区缴费，再沿标示步道看草帽山与瀑布同框。了解冬季出行前要查的路况和遇到冰雪时的折返点。"
   },
   "hero": {
     "title": "Kirkjufellsfoss",
-    "subtitle": "冰岛标志性瀑布与独特山景的摄影胜地",
+    "subtitle": "冰岛斯奈山半岛 · 从瀑布步道看教会山",
     "rating": "4.6",
     "reviewCount": "7,679 条评价",
-    "hours": "全天 24 小时开放",
+    "hours": "建议白天观景",
     "openMaps": "查看位置",
     "bgImage": "/gallery/Kirkjufellsfoss (1).jpg",
     "openMapsUrl": "https://maps.app.goo.gl/f1JesQgkNCFUtFNr7"
@@ -16,15 +16,15 @@
   "intro": {
     "aboutTitle": "关于 Kirkjufellsfoss",
     "aboutText": "Kirkjufellsfoss 是冰岛被拍摄最多的瀑布之一，位于斯奈山半岛 Grundarfjörður 附近的标志性 Kirkjufell 山旁。",
-    "title": "探索冰岛最具摄影价值的瀑布",
-    "description": "Kirkjufellsfoss 是一个小而震撼的瀑布，已成为冰岛最具标志性的摄影地点之一。Kirkjufell 山在背景中戏剧性地拔地而起，提供了令人惊叹的全景视角。\n\n瀑布由多个级联组成，有一条步行小径可以让你从不同角度观赏。无论你是在明亮的夏季午夜阳光还是冬季的北极光季节来访，Kirkjufellsfoss 都不会让你失望。",
+    "title": "在哪里能看到教会山与瀑布同框？",
+    "description": "Kirkjufellsfoss 是教会山瀑布，公路另一边的 Kirkjufell 才是常说的草帽山。想看到流水在前、山峰在后的画面，从 Grundarfjörður 镇西的瀑布停车区出发，留在瀑布这一侧，走到开放的观景台再回望山峰即可。",
     "visitGuide": {
       "title": "游览建议",
       "items": [
-        "最佳摄影光线是日出或日落时分",
-        "瀑布周围的步行小径轻松易行，适合所有年龄段",
-        "夏季可体验午夜阳光，冬季可观赏北极光",
-        "指定小径提供多个观赏角度"
+        "导航到瀑布停车区。",
+        "下车先核对车型和缴费告示。",
+        "按现行路标走，旧脚印可能通往已封的路段。",
+        "为步行折返和回程行车留出日照时间。"
       ]
     },
     "highlights": {
@@ -37,12 +37,12 @@
       ]
     },
     "alsoKnownAs": {
-      "title": "别名",
+      "title": "地图上的地名",
       "items": [
-        "教堂山瀑布",
-        "Kirkjufell 瀑布",
-        "斯奈山半岛标志",
-        "草帽山"
+        "Kirkjufellsfoss · 教会山瀑布",
+        "Kirkjufell · 教会山（草帽山）",
+        "Grundarfjörður · 附近小镇",
+        "Snæfellsnes · 斯奈山半岛"
       ]
     }
   },
@@ -62,47 +62,37 @@
     "addressValue": "WMGQ+FFJ, 351 Grundarfjörður, Iceland"
   },
   "hours": {
-    "title": "开放时间",
-    "fortress": "景区开放",
-    "fortressDesc": "瀑布及周边区域全年全天 24 小时可进入。无需门票。",
-    "fortressTime": "24 小时",
-    "tip": "建议白天参观以确保安全。夏季提供午夜阳光观赏机会。",
-    "rosenborg": "全年 24 小时开放",
-    "rosenborgTime": "00:00-24:00 (无关闭时间)",
-    "summer": "夏季 (5月-9月)",
-    "summerTime": "00:00-24:00 (无关闭时间)",
-    "winter": "冬季 (10月-4月)",
-    "winterTime": "00:00-24:00 (无关闭时间)",
-    "christmas": "节假日",
-    "christmasTime": "00:00-24:00 (无关闭时间)"
+    "title": "什么时候适合走瀑布步道？",
+    "summer": "夏季",
+    "summerTime": "先看步道公告",
+    "winter": "冬季",
+    "winterTime": "按日照安排往返",
+    "christmas": "强风",
+    "christmasTime": "避开迎风台阶",
+    "rosenborg": "结冰或视线不清",
+    "rosenborgTime": "提前折返",
+    "tip": "出发前查阅<roads>54 号公路路况</roads>和 <safety>SafeTravel 警报</safety>。即使公路通行，观景台阶仍可能结冰。"
   },
   "tickets": {
-    "title": "门票价格",
-    "fortress": "瀑布景区与步道",
-    "free": "免费开放",
-    "fortressDesc": "Kirkjufellsfoss 瀑布景区、观景台及周边步道全天 24 小时免费向公众开放，无需购买任何门票。",
-    "parking": "停车场收费 (自2023年起)",
-    "parkingDesc": "虽然景点免费，但使用瀑布旁的官方停车场需要支付停车费（用于场地维护）。",
-    "parkingPrice": "1000 ISK / 次",
-    "garden": "免费入场（无门票）",
-    "gardenPrice": "0 ISK（冰岛克朗）/ 0 欧元",
-    "rosenborg": "Free admission",
-    "adults": "成人票：免费",
-    "adultsPrice": "0 ISK",
-    "students": "学生票：免费",
-    "studentsPrice": "0 ISK",
-    "under17": "17 岁以下门票：免费",
-    "under17Price": "0 ISK",
-    "card": "无票卡 / 通票要求",
-    "cardPrice": "不适用（无卡）",
-    "note": "补充说明（重要）：景点本身永久免费，24 小时开放、无门票、无年龄限制。唯一费用：停车场收费约 1000 ISK / 次，非强制，附近有少量免费车位。无任何二次收费项目。"
+    "title": "教会山瀑布停车缴费",
+    "garden": "私人停车场",
+    "gardenPrice": "全天收费",
+    "rosenborg": "缴费方式",
+    "adults": "计费依据",
+    "adultsPrice": "按车型",
+    "students": "现场支付",
+    "studentsPrice": "扫描告示牌二维码",
+    "under17": "手机应用",
+    "under17Price": "EasyPark",
+    "card": "查看 Sannir 最新停车费",
+    "cardPrice": "请在当天完成缴费，逾期会有附加费。EasyPark 另收服务费。若已启用 CameraPark，请先核对自动扣款记录，避免重复支付。"
   },
   "transport": {
     "title": "交通方式",
     "walking": {
       "title": "自驾（推荐）",
       "badge": "推荐",
-      "desc": "从雷克雅未克沿1号环岛公路向北，转54号公路即可到达，全程约2.5-3小时。路况良好，但冬季需注意冰雪路面。"
+      "desc": "沿 1 号公路向北，再转 54 号公路往 Grundarfjörður，出发前先查路况。"
     },
     "bus": "公交巴士",
     "car": {
@@ -110,31 +100,31 @@
       "desc": "请查阅 Strætó 58 和 82 路的衔接班次，到达 Grundarfjörður 镇后另行安排前往瀑布。"
     },
     "metro": "自驾（推荐）",
-    "metroDesc": "从雷克雅未克出发约2.5-3小时，沿途风景优美，是游览斯奈山半岛的最佳方式。",
+    "metroDesc": "沿 1 号公路向北，再转 54 号公路往 Grundarfjörður，出发前先查路况。",
     "train": "参加旅游团",
     "trainDesc": "许多从雷克雅未克出发的斯奈山半岛一日游都会将Kirkjufellsfoss作为重点打卡地。",
     "busDesc": "可查询 Strætó 58 和 82 路前往 Grundarfjörður 镇，瀑布段需另行安排。",
-    "taxi": "从雷克雅未克出发",
-    "taxiDesc": "距离首都约180公里，车程2.5-3小时。",
+    "taxi": "冬季自驾",
+    "taxiDesc": "给返程留出日照时间。若风雪影响行车安全，推迟到访。",
     "rideshare": "停车场",
     "rideshareDesc": "瀑布旁设专用停车场，请按入口告示缴费，再沿步道步行到观景点。",
     "cycling": "从停车场步行",
-    "cyclingDesc": "从停车场沿着修葺良好的小径步行1-2分钟即可到达观景台。",
+    "cyclingDesc": "沿瀑布步道标志走，到台阶前先看路面，再决定是否下行。",
     "fromStation": "从Grundarfjörður小镇出发",
-    "fromStationDesc": "距离小镇仅2.5公里，开车3分钟即可到达。",
+    "fromStationDesc": "沿 54 号公路往西，按 Kirkjufellsfoss 停车区标志转入。",
     "fromNyhavn": "从雷克雅未克出发",
-    "fromNyhavnDesc": "距离首都约180公里，车程2.5-3小时。"
+    "fromNyhavnDesc": "沿 1 号公路向北，再转 54 号公路往 Grundarfjörður，出发前先查路况。"
   },
   "route": {
-    "title": "游览路线",
-    "overview": "游览 Kirkjufellsfoss 非常简单直接。建议预留 1-1.5 小时，从不同的角度拍摄瀑布和背景的教会山。",
+    "title": "从停车场到瀑布观景台",
+    "overview": "不必走遍所有平台。到第一个开放的观景台先看看角度，若已能看到山与水，台阶又湿滑，就在这里折返。",
     "steps": [
-      "到达与停车：将车停在公路旁的免费停车场",
-      "下层瀑布：首先映入眼帘的是下层瀑布，可以在桥上或水边拍摄",
-      "沿着小径向上：沿着维护良好的小径向山坡上走",
-      "经典机位：到达上层瀑布旁的观景台，这里是将瀑布作为前景、教会山作为背景的最佳拍摄点",
-      "过桥：穿过瀑布上方的小桥，从另一侧欣赏不同光线下的景色",
-      "返程下山：沿原路平缓下山返回停车场，途中可再次停留拍摄不同时段的光影效果"
+      "车停在哪里？从 54 号公路转入有标志的 Kirkjufellsfoss 停车区。车位已满就改时再来，别停在路肩。",
+      "只拍一张照片也要缴费吗？停车场全天收费，短停也要核对车型，按现场告示缴费。",
+      "从停车区往哪走？认准通往旧桥和瀑布观景台的路标。若现场设有改道标志，以它为准，别照旧地图抄近路。",
+      "怎样拍到山和瀑布？在开放平台的护栏内面向山峰，稍稍压低镜头，把层叠的水流收入画面下方。",
+      "一定要下台阶吗？各层平台之间有台阶。同行的人如果上下楼梯不便，可以留在上层，避免回程还要爬阶。",
+      "遇到冰雪怎么办？在结冰路段前沿标示步道折返。积雪盖住路标或风大到站不稳时，放弃步行。"
     ],
     "tips": {
       "title": "游览贴士",
@@ -151,15 +141,15 @@
     "spots": [
       {
         "name": "经典明信片视角",
-        "desc": "位于上层瀑布旁，使用广角镜头将瀑布流水作为前景，背景是完整的教会山。这也是《权力的游戏》取景地视角。"
+        "desc": "在护栏内用广角收进完整山峰和近处水流。"
       },
       {
         "name": "小桥流水",
-        "desc": "站在瀑布上方的小桥上，可以拍摄水流奔腾而下的动感画面。"
+        "desc": "若桥边通道开放，可从侧面拍水流，留出通行空间。"
       },
       {
         "name": "北极光机位",
-        "desc": "冬季夜晚，在停车场附近或经典机位处架设三脚架，这里光污染极低，是拍摄北极光与山峰同框的绝佳地点。"
+        "desc": "白天先熟悉步道。夜间看不清路缘或地面结冰时，放弃夜拍。"
       }
     ],
     "tips": "使用ND滤镜（减光镜）可以帮助你在白天拍出如丝绸般柔滑的水流效果。由于风大，务必使用稳固的三脚架。"
@@ -363,8 +353,9 @@
     ]
   },
   "officialManagement": {
-    "title": "关于 Kirkjufellsfoss",
-    "text": "Kirkjufellsfoss 位于冰岛斯奈山半岛的 Grundarfjörður 附近，是冰岛最具代表性的自然景观之一。它与背后的 Kirkjufell（教会山/草帽山）共同构成了冰岛被拍摄最多的标志性画面。该区域由冰岛环境署与当地市镇共同进行生态保护与旅游管理。"
+    "title": "看教会山需要登顶吗？",
+    "text": "不用。沿瀑布步道就能看山。山体陡峭，岩面湿滑，冬季禁止攀登。",
+    "link": "教会山观景位置与安全须知"
   },
   "privacy": {
     "title": "隐私政策",

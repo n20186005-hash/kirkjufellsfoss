@@ -20,7 +20,10 @@ export async function generateMetadata({ params }: Props) {
   const locale = guideLocale(requested);
   const place = nearbyPlaces.find((entry) => entry.slug === slug);
   if (!place) notFound();
-  return guideMetadata(locale, place[locale].name, place[locale].description, slug);
+  const title = slug === 'kirkjufell'
+    ? (locale === 'en' ? 'Kirkjufell Viewpoints | See the Mountain from Kirkjufellsfoss' : 'Kirkjufell 教会山｜从瀑布看草帽山的观景位置与冬季安全')
+    : place[locale].name;
+  return guideMetadata(locale, title, place[locale].description, slug);
 }
 
 export default async function NearbyDetail({ params }: Props) {
@@ -157,7 +160,11 @@ export default async function NearbyDetail({ params }: Props) {
               <h2 className="text-2xl font-semibold">{t.walk}</h2>
               <ol className="mt-3 list-decimal space-y-2 pl-5 marker:font-semibold marker:text-[var(--accent)]">
                 <li>{locale === 'zh' ? '到访起点' : 'Start at'} · {info.area}</li>
-                <li>{details.walk}</li>
+                <li>{details.walk}{slug === 'kirkjufell' && (
+                  <Link className="ml-1 underline" href={{ pathname: '/', hash: 'waterfall-walk' }}>
+                    {locale === 'en' ? 'Walk from Kirkjufellsfoss parking' : '从教会山瀑布停车区出发的步行路线'}
+                  </Link>
+                )}</li>
               </ol>
             </section>
             <section>
@@ -174,10 +181,12 @@ export default async function NearbyDetail({ params }: Props) {
             </section>
             <section>
               <h2 className="text-3xl font-semibold">{t.faq}</h2>
-              <details className="mt-4 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
-                <summary className="cursor-pointer font-semibold">{details.question}</summary>
-                <p className="mt-3">{details.answer}</p>
-              </details>
+              {[[details.question, details.answer], ...('more' in details ? details.more : [])].map(([question, answer]) => (
+                <details key={question} className="mt-4 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
+                  <summary className="cursor-pointer font-semibold">{question}</summary>
+                  <p className="mt-3">{answer}</p>
+                </details>
+              ))}
             </section>
             <section>
               <h2 className="text-3xl font-semibold">{labels.lodging}</h2>

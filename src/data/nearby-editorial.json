@@ -2,15 +2,59 @@
   "kirkjufell": {
     "zh": {
       "background": "对照山腰的水平岩层和两侧不对称的山坡，最容易看出为何同一座山从瀑布边和镇上看起来形状不同。",
-      "walk": "先从瀑布下方的步道看山的完整轮廓，再从标示的小桥附近看水流与岩层。",
+      "walk": "沿标示步道往旧桥方向走，先在第一个开放平台看山，再决定是否下台阶。",
       "question": "需要登山才能拍到经典画面吗？",
-      "answer": "瀑布一侧的低位步道就能拍到山峰与水流，按原路返回停车区即可。"
+      "answer": "瀑布一侧的低位步道就能拍到山峰与水流，按原路返回停车区即可。",
+      "more": [
+        [
+          "驾车导航选哪个地点？",
+          "选择 Kirkjufellsfoss Parking。Kirkjufell 标记的是山体，跟着山峰定位走可能会错过瀑布入口。"
+        ],
+        [
+          "车位满了能在 54 号公路边停吗？",
+          "请留出路肩，继续开到合法停车处，等有车位时再回来。"
+        ],
+        [
+          "租车怎么缴费？",
+          "付款前对照实车核对车牌，先看 CameraPark 是否已自动扣款，再按需扫现场二维码或用 EasyPark 支付。"
+        ],
+        [
+          "不下台阶也能看见山吗？",
+          "上层观景区开放且视野清楚时，在那里就能望向山峰。换到下层平台，主要变化是前景中水流的占比。"
+        ],
+        [
+          "冬季瀑布步道开放就能登山吗？",
+          "冬季禁止攀登教会山。即使停车场开放，遇到步道结冰或强风影响站立，也应折返。"
+        ]
+      ]
     },
     "en": {
       "background": "Compare the horizontal bands and uneven slopes. The mountain’s silhouette looks very different from town and from the falls.",
-      "walk": "Start on the lower waterfall path for the whole silhouette, then use the signed bridge approach for views of the stream and rock layers.",
+      "walk": "Follow the signed approach towards the old bridge. Check the view from the first open platform before deciding whether to descend any steps.",
       "question": "Do I need to climb for the classic view?",
-      "answer": "The lower waterfall path gives you both the summit and stream in one frame. Return by the same path."
+      "answer": "The lower waterfall path gives you both the summit and stream in one frame. Return by the same path.",
+      "more": [
+        [
+          "Which map pin should I use?",
+          "Choose Kirkjufellsfoss Parking for the drive. A pin for Kirkjufell marks the mountain and can take you away from the waterfall approach."
+        ],
+        [
+          "Can I stop on Route 54 if the lot is full?",
+          "Keep the shoulder clear. Continue to a legal stopping place and return when a space becomes available."
+        ],
+        [
+          "How do I pay with a rental car?",
+          "Check the registration against the car before confirming payment. Use the posted QR code or EasyPark and check for an automatic CameraPark payment first."
+        ],
+        [
+          "Can I see the peak without descending the steps?",
+          "Look towards the mountain from the upper viewing area if it is open. Lower platforms change how much water you see in the foreground."
+        ],
+        [
+          "Does an open waterfall path mean I can climb in winter?",
+          "No. Winter climbing is prohibited. If ice covers the viewing path or wind makes it hard to stand, turn back even if the car park is open."
+        ]
+      ]
     },
     "accessQuery": "Kirkjufellsfoss Parking, Grundarfjörður Iceland"
   },
